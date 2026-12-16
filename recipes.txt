@@ -1,3 +1,6 @@
-Alfredo Pasta
-Chicken Beryani
-Chocklate Cake
+Italian Recipe:
+    Alfredo Pasta
+Indian Recipe:
+    Chicken Beryani
+Dessert:
+    Chocklate Cake
